@@ -1,14 +1,30 @@
-import styles from './Footer.module.css'
+import { Link } from "react-router-dom";
+
 
 export default function Footer() {
     return (
-        <footer className={styles.footer}>
-            <div className={styles.content}>
-                <p>© 2026 MójSklep.pl</p>
-                <div className={styles.links}>
-                    <a href="#regulamin">Regulamin</a>
-                    <a href="#polityka">Polityka prywatności</a>
-                    <a href="#kontakt">Kontakt</a>
+        <footer className="bg-slate-900 text-slate-400 py-4 mt-auto">
+            <div className="max-w-8xl mx-auto px-10 flex flex-col md:flex-row justify-between items-center text-sm">
+                <p></p>
+                <div className="flex gap-10">
+                    <Link 
+                        to="/regulamin" 
+                        className="text-slate-400 hover:text-white transition-colors"
+                    >
+                        Regulamin
+                    </Link>
+                    <Link 
+                        to="/polityka" 
+                        className="text-slate-400 hover:text-white transition-colors"
+                    >
+                        Polityka prywatności
+                    </Link>
+                    <Link 
+                        to="/informacje" 
+                        className="text-slate-400 hover:text-white transition-colors"
+                    >
+                        Kontakt
+                    </Link>
                 </div>
             </div>
         </footer>

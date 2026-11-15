@@ -1,9 +1,8 @@
 import { Outlet } from 'react-router-dom'
-import styles from './Main.module.css'
 
 export default function Main() {
     return (
-        <main className={styles.content}>
+        <main className="flex-1 bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
             <Outlet />
         </main>
     )

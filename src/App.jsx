@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import Catalog from './pages/Catalog';
 import CatalogProduct from './pages/CatalogProduct';
+import Info from './pages/Info';
 
 function Home() {
     return (
@@ -10,16 +11,6 @@ function Home() {
             <p>
                 To jest strona główna. Po lewej stronie masz menu z kategoriami, a na górze nawigację. 
             </p>
-        </div>
-    );
-}
-
-
-function Info() {
-    return (
-        <div>
-            <h1>Informacje o sklepie</h1>
-            <p>Tutaj dane kontaktowe, linki i godziny otwarcia.</p>
         </div>
     );
 }
