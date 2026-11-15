@@ -1,4 +1,12 @@
+import { useNavigate } from "react-router-dom";
+
 export default function ProductCard({ product }) {
+    const navigate = useNavigate();
+
+    const handleDetailsClick = () => {
+        navigate(`/produkt/${product.id}`);
+    };
+
     return (
         <div className="bg-white border border-slate-200 rounded-lg p-2 flex flex-col justify-between">
             <div>
@@ -25,7 +33,10 @@ export default function ProductCard({ product }) {
                 <span className="font-bold text-slate-950 text-base sm:text-lg">
                     {product.priceGross} {product.currency === 'PLN' ? 'zł' : product.currency}
                 </span>
-                <button className="bg-indigo-50 text-indigo-600 hover:bg-indigo-600 hover:text-white px-3 py-1 rounded-lg text-xs sm:text-sm font-medium transition-colors cursor-pointer">
+                <button
+                    onClick={handleDetailsClick}
+                    className="bg-indigo-50 text-indigo-600 hover:bg-indigo-600 hover:text-white px-3 py-1 rounded-lg text-xs sm:text-sm font-medium transition-colors cursor-pointer"
+                >
                     Szczegóły
                 </button>
             </div>

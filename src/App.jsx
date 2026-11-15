@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import Catalog from './pages/Catalog';
+import CatalogProduct from './pages/CatalogProduct';
 
 function Home() {
     return (
@@ -39,9 +40,10 @@ export default function App() {
               <Routes>
                   {/* Catalog */}
                   <Route element={<Layout />}>
-                      <Route path="/" element={<Home />} />
-                      <Route path="/katalog" element={<Catalog />} />
-                      <Route path="/informacje" element={<Info />} />
+                        <Route path="/" element={<Home />} />
+                        <Route path="/katalog" element={<Catalog />} />
+                        <Route path="/produkt/:id" element={<CatalogProduct />} />
+                        <Route path="/informacje" element={<Info />} />
                   </Route>
 
                   {/* Admin */}
