@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
+import Catalog from './pages/Catalog';
 
 function Home() {
     return (
@@ -12,14 +13,6 @@ function Home() {
     );
 }
 
-function Catalog() {
-    return (
-        <div>
-            <h1>Katalog produktów</h1>
-            <p>Tutaj pojawi się pełna lista towarów.</p>
-        </div>
-    );
-}
 
 function Info() {
     return (
