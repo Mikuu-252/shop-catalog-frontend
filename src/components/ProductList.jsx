@@ -16,6 +16,8 @@ export default function ProductList() {
     const itemsPerPage = parseInt(searchParams.get('size') || '15', 10);
     const selectedGroup = searchParams.get('group');
     const selectedTrait = searchParams.get('trait');
+    const search = searchParams.get('search');
+    const sort = searchParams.get('sort');
 
     useEffect(() => {
         setLoading(true);
@@ -28,6 +30,12 @@ export default function ProductList() {
         if (selectedTrait) {
             url += `&trait=${encodeURIComponent(selectedTrait)}`;
         }
+        if (search) {
+            url += `&search=${encodeURIComponent(search)}`;
+        }
+        if (sort) {
+            url += `&sort=${encodeURIComponent(sort)}`;
+        }
 
         api.get(url)
             .then((response) => {
@@ -39,7 +47,7 @@ export default function ProductList() {
                 setError(err.message);
                 setLoading(false);
             });
-    }, [page, itemsPerPage, selectedGroup, selectedTrait]);
+    }, [page, itemsPerPage, selectedGroup, selectedTrait, search, sort]);
 
     const handlePageChange = (newPage) => {
         const newParams = new URLSearchParams(searchParams);

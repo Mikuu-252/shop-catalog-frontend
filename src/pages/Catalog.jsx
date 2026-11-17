@@ -1,4 +1,5 @@
 import ProductList from './../components/ProductList';
+import SearchBar from './../components/SearchBar';
 
 export default function Catalog() {
     return (
@@ -9,6 +10,8 @@ export default function Catalog() {
                 </h1>
             </div>
             
+            <SearchBar/>
+
             <ProductList />
         </div>
     );
