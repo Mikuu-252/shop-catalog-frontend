@@ -8,6 +8,7 @@ import Info from './pages/Info';
 import AdminLogin from './pages/AdminLogin'
 import AdminSettings from './pages/AdminSettings'
 import AdminManualSync from './pages/AdminManualSync';
+import CookieConsent from './components/CookieConsent';
 
 
 function Home() {
@@ -43,6 +44,8 @@ export default function App() {
 
                 <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
+
+            <CookieConsent />
         </BrowserRouter>
     );
 }
