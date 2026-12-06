@@ -7,6 +7,7 @@ import CatalogProduct from './pages/CatalogProduct';
 import Info from './pages/Info';
 import AdminLogin from './pages/AdminLogin'
 import AdminSettings from './pages/AdminSettings'
+import AdminManualSync from './pages/AdminManualSync';
 
 
 function Home() {
@@ -36,6 +37,7 @@ export default function App() {
                 <Route path="/admin" element={<AdminLogin />} />
                 <Route element={<AdminLayout />}>
                     <Route path="/admin/panel" element={<AdminSettings />} />
+                    <Route path="/admin/sync" element={<AdminManualSync />} />
                 </Route>
 
 

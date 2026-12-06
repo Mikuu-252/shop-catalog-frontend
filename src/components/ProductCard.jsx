@@ -18,13 +18,13 @@ export default function ProductCard({ product }) {
                             className="w-full h-full object-contain"
                         />
                     ) : (
-                        <div className="text-slate-400 text-sm">Brak zdjęcia</div>
+                        <div className="text-slate-500 text-sm">Brak zdjęcia</div>
                     )}
                 </div>
-                <h3 className="font-semibold mb-1 line-clamp-2">
+                <h2 className="font-semibold mb-1 line-clamp-2">
                     {product.name}
-                </h3>
-                <p className="text-xs text-slate-400 mb-2">
+                </h2>
+                <p className="text-xs text-slate-500 mb-2">
                     Jednostka: {product.unitOfMeasure}
                 </p>
             </div>

@@ -68,12 +68,15 @@ export default function SearchBar() {
             </div>
 
             <div className="w-full md:w-auto flex items-center gap-3">
-                <span className="font-semibold text-slate-500 text-xs uppercase tracking-wider">
+                <label 
+                htmlFor="sort"
+                className="font-semibold text-slate-500 text-xs uppercase tracking-wider">
                     Sortowanie:
-                </span>
+                </label>
                 <select 
                     value={sortOption}
                     onChange={handleSortChange}
+                    id="sort"
                     className="w-full md:w-auto px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-800 cursor-pointer"
                 >
                     <option value="">Domyślne</option>
