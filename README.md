@@ -87,3 +87,10 @@ npm run build
 Wynik budowania zostanie zapisany w katalogu `dist/`. Tę zawartość można opublikować na serwerze statycznym lub skonfigurować jako aplikację Vite za zaplecza HTTP.
 
 Uwaga: aplikacja korzysta z `BrowserRouter`, dlatego serwer hostujący build musi przekierowywać wszystkie nieznane ścieżki do `index.html`.
+
+## Autor
+
+**Dawid Góra**
+
+- GitHub: [Mikuu-252](https://github.com/Mikuu-252)
+- Repozytorium: [Mikuu-252/shop-catalog-frontend](https://github.com/Mikuu-252/shop-catalog-frontend)
