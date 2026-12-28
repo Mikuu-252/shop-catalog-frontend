@@ -9,6 +9,8 @@ import AdminLogin from './pages/AdminLogin'
 import AdminSettings from './pages/AdminSettings'
 import AdminManualSync from './pages/AdminManualSync';
 import CookieConsent from './components/CookieConsent';
+import TermsOfService from './pages/TermsOfService';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 
 
 function Home() {
@@ -32,6 +34,8 @@ export default function App() {
                     <Route path="/katalog" element={<Catalog />} />
                     <Route path="/produkt/:id" element={<CatalogProduct />} />
                     <Route path="/informacje" element={<Info />} />
+                    <Route path="/regulamin" element={<TermsOfService />} />
+                    <Route path="/polityka" element={<PrivacyPolicy />} />
                 </Route>
 
                 {/* Admin */}
